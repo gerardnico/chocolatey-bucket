@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated with JReleaser 1.21.0 at 2025-12-09T16:29:10.713638188+01:00 -->
+<!-- Do not remove this test for UTF-8: if “Ω” doesn’t appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <!-- required -->
+    <id>xmli</id>
+    <version>0.1.0</version>
+    <authors>Nico &lt;nico@gerardnico.com&gt;</authors>
+    <description>XML Cli</description>
+    <!-- optional -->
+    <title>Xml Cli</title>
+    <projectUrl>https://github.com/gerarnico/java-xml-xhtml</projectUrl>
+    <copyright>2025 Gerardnico</copyright>
+    <licenseUrl>https://spdx.org/licenses/Apache-2.0.html</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <tags>xml cli</tags>
+    <summary>XML Cli</summary>
+    <projectSourceUrl>https://github.com/gerardnico/java-xml-html</projectSourceUrl>
+    <packageSourceUrl>https://github.com/gerardnico/chocolatey-bucket</packageSourceUrl>
+    <docsUrl>https://github.com/gerarnico/java-xml-xhtml</docsUrl>
+    <bugTrackerUrl>https://github.com/gerardnico/java-xml-html/issues</bugTrackerUrl>
+    <releaseNotes>https://github.com/gerardnico/java-xml-html/releases/tag/v0.1.0</releaseNotes>
+    
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
